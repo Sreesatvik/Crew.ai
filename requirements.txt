@@ -1,0 +1,10 @@
+crewai[google-genai]==1.15.50
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+pydantic==2.12.5
+python-dotenv==1.2.4
+ddgs==9.16.1
+requests==2.34.2
+beautifulsoup4==4.15.0
+pandas==3.1.0
+certifi==2026.10.23
